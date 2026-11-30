@@ -1,5 +1,5 @@
 {% set name = "dep-logic" %}
-{% set version = "0.8.0" %}
+{% set version = "0.8.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dep_logic-{{ version }}.tar.gz
-  sha256: 25b8f42a512fe8ee8b11e99937b9235151b341f181aab2fa6f17557e350833ee
+  sha256: 9ef9525860653240750981bb0eb4859fd16c91fa10e1ad763a050dcec99c605f
 
 build:
   noarch: python
